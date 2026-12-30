@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/lajumate/search")
-uri.query = URI.encode_www_form('query' => 'https://lajumate.ro/anunturi/imobiliare')
+uri.query = URI.encode_www_form('query' => 'https://lajumate.ro/anunturi/t/dacia')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

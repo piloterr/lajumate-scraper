@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://lajumate.ro/anunturi/imobiliare");
+        String query = "query=" + enc("https://lajumate.ro/anunturi/t/dacia");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/lajumate/search?" + query))

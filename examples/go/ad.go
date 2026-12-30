@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://lajumate.ro/ad/casa-3-camere-zona-centrala-17000808")
+	params.Set("query", "https://lajumate.ro/ad/studio-cloud-9-evolution-2026-etaj-9-17295097")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/lajumate/ad?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

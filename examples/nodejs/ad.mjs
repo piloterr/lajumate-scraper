@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node ad.mjs
 
 const params = new URLSearchParams({
-  "query": "https://lajumate.ro/ad/casa-3-camere-zona-centrala-17000808",
+  "query": "https://lajumate.ro/ad/studio-cloud-9-evolution-2026-etaj-9-17295097",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/lajumate/ad?${params}`, {

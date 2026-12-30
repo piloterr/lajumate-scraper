@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://lajumate.ro/ad/casa-3-camere-zona-centrala-17000808");
+    "query=" + Uri.EscapeDataString("https://lajumate.ro/ad/studio-cloud-9-evolution-2026-etaj-9-17295097");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/lajumate/ad?" + query);
 var body = await response.Content.ReadAsStringAsync();

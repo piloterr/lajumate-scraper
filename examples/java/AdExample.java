@@ -14,7 +14,7 @@ public class AdExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://lajumate.ro/ad/casa-3-camere-zona-centrala-17000808");
+        String query = "query=" + enc("https://lajumate.ro/ad/studio-cloud-9-evolution-2026-etaj-9-17295097");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/lajumate/ad?" + query))
